@@ -7,6 +7,7 @@
 - Decisão do dono: uma só regra (AskUserQuestion na sessão, `kanban ask` ausente ou com imagem), a mesma na `kanban` e na `estudio`.
 - Projeto com `.kanban/`: o kanban é o quadro; passos 3 e 9 mandam criar, mover e fechar o cartão.
 - Passo 2: plano caro ou difícil de desfazer passa pela `/critica` antes de ir ao dono.
+- Removida a afirmação falsa de que o `SKILL.md` carrega em toda sessão (só a descrição carrega).
 
 ## 2026-11-12 — v2.2
 

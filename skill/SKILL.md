@@ -53,5 +53,3 @@ as regras do arquivo do agente coladas no prompt.
 ## Evolução da skill
 
 Ao fim de sessão em que algo deu errado ou certo de forma instrutiva, siga `referencia/evolucao.md`.
-
-Este arquivo carrega em toda sessão: detalhe vai para `referencia/`.
