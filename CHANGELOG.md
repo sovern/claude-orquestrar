@@ -3,6 +3,7 @@
 ## 2026-11-28 — v2.3
 
 - Agentes: `implementer-lite` removido; edição mecânica vai para `implementer` com `model: haiku`.
+- A skill chama o orquestrador de "o modelo principal", não de "Opus".
 
 ## 2026-11-12 — v2.2
 

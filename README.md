@@ -2,7 +2,7 @@
 
 Skill do Claude Code (`/orquestrar`) para um fluxo de trabalho em camadas:
 
-- **O Opus organiza e revisa.** Ele quebra o trabalho, escreve specs, escolhe o modelo de cada tarefa, revisa os diffs,
+- **O modelo principal organiza e revisa.** Ele quebra o trabalho, escreve specs, escolhe o modelo de cada tarefa, revisa os diffs,
   compila, testa e commita.
 - **Modelos menores implementam.** Cada tarefa vai para o modelo mais barato que dá conta dela. A tabela abaixo mostra
   qual agente faz o quê.
@@ -70,7 +70,7 @@ subagentes ficam como reserva.
 | Achar arquivo, símbolo, call site, linha; ler trecho conhecido | `scout` | Haiku |
 | Aplicar um padrão já definido (listas, dados, edições repetitivas) | `implementer` com `model: haiku` | Haiku |
 | Código que exige raciocínio (refactor, lógica nova, depuração) | `implementer` | Sonnet |
-| Coordenar, decidir, revisar, integrar | orquestrador | Opus |
+| Coordenar, decidir, revisar, integrar | orquestrador | modelo principal |
 
 Opus em subagente só com justificativa explícita.
 

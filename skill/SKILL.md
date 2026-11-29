@@ -1,15 +1,15 @@
 ---
 name: orquestrar
-description: Workflow de orquestração em camadas. O Opus organiza, delega, revisa, testa e commita; quem implementa são agentes menores, escolhidos pela complexidade (Haiku para buscas e trabalho mecânico, Sonnet para código de verdade) ou um implementador externo (ex. muse) quando houver cota. Use quando o usuário pedir para delegar, paralelizar, "soltar tarefas", orquestrar agentes, economizar modelo, ou digitar /orquestrar. Também deve ser seguida em qualquer trabalho de várias frentes num projeto onde a memória diga que este workflow vale.
+description: Workflow de orquestração em camadas. O modelo principal organiza, delega, revisa, testa e commita; quem implementa são agentes menores, escolhidos pela complexidade (Haiku para buscas e trabalho mecânico, Sonnet para código de verdade) ou um implementador externo (ex. muse) quando houver cota. Use quando o usuário pedir para delegar, paralelizar, "soltar tarefas", orquestrar agentes, economizar modelo, ou digitar /orquestrar. Também deve ser seguida em qualquer trabalho de várias frentes num projeto onde a memória diga que este workflow vale.
 ---
 
-# /orquestrar: Opus organiza, agentes menores implementam
+# /orquestrar: o modelo principal organiza, agentes menores implementam
 
 ## Papéis
 
 | Papel | Quem | Faz | Não faz |
 |---|---|---|---|
-| Orquestrador | o modelo principal (Opus) | fatia, escreve specs, escolhe modelo, revisa diffs, compila, testa, commita, fala com o usuário | implementar peças grandes (correção pequena de revisão pode) |
+| Orquestrador | o modelo principal | fatia, escreve specs, escolhe modelo, revisa diffs, compila, testa, commita, fala com o usuário | implementar peças grandes (correção pequena de revisão pode) |
 | Implementador externo | CLI do projeto (ex. `muse`) | implementa a partir da spec | commitar |
 | `implementer` | Sonnet | código não trivial seguindo spec | commitar, subir de modelo sozinho |
 | `implementer` com `model: haiku` | Haiku | edição mecânica totalmente especificada | decidir design |

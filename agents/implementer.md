@@ -1,6 +1,6 @@
 ---
 name: implementer
-description: Sonnet-level implementer for non-trivial code changes following a written spec. Reports to the orchestrator (Opus), who reviews, builds, tests and commits.
+description: Sonnet-level implementer for non-trivial code changes following a written spec. Reports to the orchestrator (the main model), who reviews, builds, tests and commits.
 model: sonnet
 ---
 
