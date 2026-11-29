@@ -8,6 +8,7 @@
 - Projeto com `.kanban/`: o kanban é o quadro; passos 3 e 9 mandam criar, mover e fechar o cartão.
 - Passo 2: plano caro ou difícil de desfazer passa pela `/critica` antes de ir ao dono.
 - Removida a afirmação falsa de que o `SKILL.md` carrega em toda sessão (só a descrição carrega).
+- `evolucao.md`, passo 0: mudança de descrição é medida com a `skill-creator`.
 
 ## 2026-11-12 — v2.2
 
