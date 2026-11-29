@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28 — v2.3
+
+- Agentes: `implementer-lite` removido; edição mecânica vai para `implementer` com `model: haiku`.
+
 ## 2026-11-12 — v2.2
 
 - `spec-template.md`: Constraints dizem quem depende de quem e mandam propor, não contornar, quando falta algo na

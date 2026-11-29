@@ -12,10 +12,10 @@ description: Workflow de orquestração em camadas. O Opus organiza, delega, rev
 | Orquestrador | o modelo principal (Opus) | fatia, escreve specs, escolhe modelo, revisa diffs, compila, testa, commita, fala com o usuário | implementar peças grandes (correção pequena de revisão pode) |
 | Implementador externo | CLI do projeto (ex. `muse`) | implementa a partir da spec | commitar |
 | `implementer` | Sonnet | código não trivial seguindo spec | commitar, subir de modelo sozinho |
-| `implementer-lite` | Haiku | edição mecânica totalmente especificada | decidir design |
+| `implementer` com `model: haiku` | Haiku | edição mecânica totalmente especificada | decidir design |
 | `scout` | Haiku | buscas e leituras com `arquivo:linha` | editar, opinar |
 
-Implementador externo declarado no projeto (memória ou CLAUDE.md) e com cota substitui `implementer`/`implementer-lite`;
+Implementador externo declarado no projeto (memória ou CLAUDE.md) e com cota substitui `implementer`;
 os subagentes ficam de reserva.
 
 Agentes criados no meio da sessão só carregam na próxima; até lá, `general-purpose` com `model` (`haiku`/`sonnet`) e
@@ -23,7 +23,7 @@ as regras do arquivo do agente coladas no prompt.
 
 ## Economia (inegociável)
 
-1. Toda tarefa começa pelo modelo menor que resolve: leitura → `scout`; padrão definido → `implementer-lite`;
+1. Toda tarefa começa pelo modelo menor que resolve: leitura → `scout`; padrão definido → `implementer` com `model: haiku`;
    raciocínio de código → `implementer`.
 2. Ninguém sobe de modelo sozinho: o agente para a parte e escreve "Escalation request" com o motivo; o orquestrador
    julga, relança maior ou fatia mais.

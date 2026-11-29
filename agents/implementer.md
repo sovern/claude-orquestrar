@@ -13,7 +13,7 @@ commits. You never commit.
   known region) go to the `scout` agent (Haiku) when you have the Agent tool; otherwise do them yourself with
   Grep/Glob, reading only what you need.
 - Purely mechanical subtasks (data files, lists, renames, repetitive edits following a pattern you already wrote) go to
-  `implementer-lite` (Haiku) when you have the Agent tool.
+  an `implementer` with `model: haiku` when you have the Agent tool.
 - Never use or request a model larger than yours on your own. If you believe part of the task truly needs a larger
   model, stop that part and add to your final report a section "Escalation request" with the concrete reason (what you
   tried, why it is beyond you). The orchestrator decides.

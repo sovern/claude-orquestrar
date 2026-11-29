@@ -25,7 +25,6 @@ skill/
     licoes.md                   # regras que não cabem nos outros arquivos, por assunto
 agents/
   scout.md                      # Haiku: buscas/leituras, sem edição
-  implementer-lite.md           # Haiku: edições mecânicas totalmente especificadas
   implementer.md                # Sonnet: código não trivial a partir de spec
 install.ps1 / install.sh        # instalação no perfil do usuário
 CHANGELOG.md
@@ -69,7 +68,7 @@ subagentes ficam como reserva.
 | Trabalho | Agente | Modelo |
 |---|---|---|
 | Achar arquivo, símbolo, call site, linha; ler trecho conhecido | `scout` | Haiku |
-| Aplicar um padrão já definido (listas, dados, edições repetitivas) | `implementer-lite` | Haiku |
+| Aplicar um padrão já definido (listas, dados, edições repetitivas) | `implementer` com `model: haiku` | Haiku |
 | Código que exige raciocínio (refactor, lógica nova, depuração) | `implementer` | Sonnet |
 | Coordenar, decidir, revisar, integrar | orquestrador | Opus |
 
