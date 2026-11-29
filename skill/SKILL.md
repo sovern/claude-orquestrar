@@ -34,7 +34,7 @@ as regras do arquivo do agente coladas no prompt.
 1. **Mapear.** `scout`/`Explore` em paralelo levantam fatos com `arquivo:linha`; não leia o repositório inteiro.
 2. **Decisões do usuário.** Dono na sessão: AskUserQuestion, até 4 por vez, recomendada primeiro. Dono ausente ou
    decisão com imagem: `kanban ask`. Nos dois casos a resposta é gravada no cartão. Default óbvio: decida, registre
-   na spec, avise.
+   na spec, avise. Plano caro ou difícil de desfazer: rode `/critica` e anexe o veredito à pergunta.
 3. **Fatiar, depois especificar.** Menor tarefa que entrega algo verificável sozinha: uma área ou poucos arquivos, um
    teste ou medida própria, principal verde depois dela. Na dúvida, divida. Refatoração grande por estrangulamento
    (caminho único primeiro, depois uma família por tarefa). Tabela "tarefa → depende de" diz o que roda em paralelo.

@@ -6,6 +6,7 @@
 - A skill chama o orquestrador de "o modelo principal", não de "Opus".
 - Decisão do dono: uma só regra (AskUserQuestion na sessão, `kanban ask` ausente ou com imagem), a mesma na `kanban` e na `estudio`.
 - Projeto com `.kanban/`: o kanban é o quadro; passos 3 e 9 mandam criar, mover e fechar o cartão.
+- Passo 2: plano caro ou difícil de desfazer passa pela `/critica` antes de ir ao dono.
 
 ## 2026-11-12 — v2.2
 
