@@ -38,7 +38,8 @@ as regras do arquivo do agente coladas no prompt.
 3. **Fatiar, depois especificar.** Menor tarefa que entrega algo verificável sozinha: uma área ou poucos arquivos, um
    teste ou medida própria, principal verde depois dela. Na dúvida, divida. Refatoração grande por estrangulamento
    (caminho único primeiro, depois uma família por tarefa). Tabela "tarefa → depende de" diz o que roda em paralelo.
-   Spec por tarefa (`referencia/spec-template.md`), guardada no repositório do projeto.
+   Spec por tarefa (`referencia/spec-template.md`), guardada no repositório do projeto. Projeto com `.kanban/`:
+   crie, mova e feche o cartão (skill `kanban`).
 4. **Isolar.** Uma tarefa paralela = um worktree + um branch (`referencia/paralelismo.md`).
 5. **Escolher o modelo** de cada tarefa e dizer ao usuário por quê, uma linha cada.
 6. **Delegar e vigiar** em background: leia `referencia/delegar.md` antes do primeiro lançamento (prompt, vigia de
@@ -46,6 +47,7 @@ as regras do arquivo do agente coladas no prompt.
 7. **Revisar** com `referencia/checklist-revisao.md`, lendo o diff; o relatório é alegação.
 8. **Verificar você mesmo:** build, testes, smokes, capturas. Número medido pelo método da spec.
 9. **Integrar:** commit (o orquestrador), merge, conferência de conflito, worktree removido, handoff do projeto.
+   Projeto com `.kanban/`: crie, mova e feche o cartão (skill `kanban`).
 10. **Reportar:** pronto, corrigido na revisão, não verificado, o que depende do usuário.
 
 ## Evolução da skill

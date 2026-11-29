@@ -5,6 +5,7 @@
 - Agentes: `implementer-lite` removido; edição mecânica vai para `implementer` com `model: haiku`.
 - A skill chama o orquestrador de "o modelo principal", não de "Opus".
 - Decisão do dono: uma só regra (AskUserQuestion na sessão, `kanban ask` ausente ou com imagem), a mesma na `kanban` e na `estudio`.
+- Projeto com `.kanban/`: o kanban é o quadro; passos 3 e 9 mandam criar, mover e fechar o cartão.
 
 ## 2026-11-12 — v2.2
 
