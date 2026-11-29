@@ -20,6 +20,8 @@ git worktree add -b <branch> ../<repo>-<tarefa> HEAD
 - **Integração:** commite no branch do worktree, faça `rebase` sobre o branch principal, rode build/testes, e traga com
   `cherry-pick`. Se o branch principal está sendo editado por outro implementador, só faça cherry-pick quando não houver
   sobreposição de arquivos com o trabalho em andamento — ou espere ele terminar.
+- **Ramo de integração** (projeto que declara um): os branches da onda entram nele na ordem do quadro, o principal
+  só avança por `merge --ff-only`, depois da suíte de integração verde.
 - **Conflito no cherry-pick** quando dois branches mexeram na mesma função: não cole os dois lados. Use a
   versão mais nova como base, reaplique nela a intenção do outro lado e confira com um diff contra a base.
 - **Limpeza**, só depois de confirmar que o trabalho foi integrado: `git -C <dir> status --short` sem
