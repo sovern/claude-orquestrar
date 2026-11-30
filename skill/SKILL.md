@@ -16,7 +16,8 @@ description: Workflow de orquestração em camadas. O modelo principal organiza,
 | `scout` | Haiku | buscas e leituras com `arquivo:linha` | editar, opinar |
 
 Implementador externo declarado no projeto (memória ou CLAUDE.md) e com cota substitui `implementer`;
-os subagentes ficam de reserva.
+os subagentes ficam de reserva. Ele não substitui `scout` nem a edição mecânica: cada tarefa segue a tabela. Trabalho
+pedido por outra sessão ou agente segue as mesmas regras; quem pede não muda quem implementa.
 
 Agentes criados no meio da sessão só carregam na próxima; até lá, `general-purpose` com `model` (`haiku`/`sonnet`) e
 as regras do arquivo do agente coladas no prompt.

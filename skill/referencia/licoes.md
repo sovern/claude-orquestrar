@@ -22,6 +22,14 @@ curta por item, agrupadas por assunto. O que virou regra num desses arquivos sai
 - App web sem build: dev com `Cache-Control: no-store`; service worker novo limpa o cache e recarrega as abas. "Não
   funciona" do dono: leia o log do servidor (os 404 mostram a versão carregada).
 
+## Testes e histórico
+- Teste de imagem ou snapshot fixa o relógio; com a data do dia ele quebra no dia seguinte.
+- Bisect que aponta commit só de documentação = ambiente ou teste instável. Confirme as pontas com várias rodadas,
+  comece do commit que fixou a expectativa (`git log -S <valor>`) e trate commit que não compila como "pular" (125).
+- Teste de "instalar por cima" dirige a interface da versão antiga: guarde o artefato de cada release publicado.
+- Push que dispara publicação (tag de release) é bloqueado pelo classificador: prepare e peça ao usuário o comando
+  exato (`! git push origin <tag>`).
+
 ## Medição
 - Meça antes de mexer e diga onde está o tempo (o gargalo pedido pode ser outro, ex. linker em vez do jogo).
 - Outlier medido é rastreado até a causa antes de virar achado; depois de corrigir, meça de novo.

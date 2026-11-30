@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-30 — v2.4
+
+- `SKILL.md`, papéis: o implementador externo não substitui `scout` nem a edição mecânica; trabalho pedido por outra
+  sessão segue a mesma tabela (o dono corrigiu um orquestrador que codou à mão e depois quis mandar tudo ao externo).
+- Checklist, Verificação: falha que parece nova roda na base antes de ser atribuída à mudança.
+- `licoes.md`, "Testes e histórico": relógio fixo em snapshot, bisect que cai em commit de documentação, teste de
+  atualização contra a versão antiga, push que dispara publicação fica com o usuário.
+- Revisão do passo 0: sem conflito com as regras atuais (a regra do externo já dizia "substitui `implementer`", só
+  ganhou o limite); "prova de falha" já estava no checklist e não foi repetida; nada perigoso adicionado.
+
 ## 2026-11-28 — v2.3
 
 - Agentes: `implementer-lite` removido; edição mecânica vai para `implementer` com `model: haiku`.
